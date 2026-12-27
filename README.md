@@ -13,5 +13,8 @@ overlay and the Ubuntu 26.04 packaging.
 
 The patches maintained in `dde-overlay` are already merged here, and the tree
 contains no `debian/` directory.  Debian packaging lives in
-`ubuntu-dde/packages/deepin-pdfium/debian/`.  When the upstream project shipped
-its own README it is preserved as `README.upstream.md`; localized upstream README files are preserved as `README.upstream.<locale>.md`.
+`ubuntu-dde/packages/deepin-pdfium/debian/`.  Upstream README files are kept as
+`README.upstream*.md`.
+
+Snapshot: 1.6.0 (new self-contained PDF engine). GCC 16 compatibility: include
+`<cstdint>` in `src/engine/base/textstr.cpp`.
